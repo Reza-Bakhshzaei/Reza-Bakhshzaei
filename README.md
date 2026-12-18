@@ -64,7 +64,7 @@ I enjoy turning ideas into useful software, exploring new technologies, and buil
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://t.me/Reza_b_z">
+  <a href="https://t.me/Reza_B_Z">
     <img src="https://img.shields.io/badge/Telegram-Connect%20With%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 </p>
