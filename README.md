@@ -57,6 +57,7 @@ I enjoy turning ideas into useful software, exploring new technologies, and buil
 ## 🔗 Find Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Reza--Bakhshzaei-181717?style=for-the-badge&logo=github)](https://github.com/Reza-Bakhshzaei)
+[![Telegram](https://telegram.org/img/favicon.ico)](https://t.me/Reza_B_Z)
 
 ---
 
